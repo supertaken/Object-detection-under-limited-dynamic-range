@@ -1,4 +1,4 @@
-# HDR In-Sensor Detection: Five-Step Code
+# HDR In-Sensor Detection
 
 This repository provides five independent Python scripts that cover the full pipeline, from training the detector to the LDR/HDR comparison:
 
