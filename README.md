@@ -156,19 +156,8 @@ python 05_compare_detection.py --light outputs/light --out outputs/compare --sav
 
 The default output of each step is the default input of the next one. Run all commands from the repository root.
 
-## 6. Model weights
 
-No pretrained or trained weights are included in this repository; every `*.pth` file is excluded by `.gitignore`. Running steps 1–3 generates them in `models/`:
-
-| File | Produced by |
-|---|---|
-| `models/float_model.pth` | step 1 |
-| `models/q9_model.pth` | step 2 |
-| `models/q9_finetuned.pth` | step 3 |
-
-Steps 4 and 5 read `models/q9_finetuned.pth` by default. To run only steps 4–5, complete the training in steps 1–3 first.
-
-## 7. Notes
+## 6. Notes
 
 - The five scripts are independent and share no module; each performs exactly one task.
 - Steps 1 and 3 are single-run, single-seed training.
